@@ -37,7 +37,7 @@ namespace Курсовой_проект
             void scan_button_click(object sender, EventArgs e)
             {
 
-                string root = @"C:\Users\79588\Desktop";
+                string root = @"C:\";
                 Directory_walk(root);
                 if (virus_files.Count != 0)
                 {
@@ -176,7 +176,7 @@ namespace Курсовой_проект
         }
 
         // Вирусная база
-        static public string[] md5_signatures = File.ReadAllLines("C:\\Users\\79588\\Desktop\\КП ТИМП\\Курсовой проект\\virus_base.txt");
+        static public string[] md5_signatures = File.ReadAllLines("директория вирусов");
 
         // Функция, возвращающая хеш код файла
         static public string get_md5(string input)
@@ -217,4 +217,5 @@ namespace Курсовой_проект
             }
         }
     }
+
 }
